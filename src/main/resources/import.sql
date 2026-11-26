@@ -16,12 +16,14 @@ INSERT INTO tb_event(name, date, url, city_id) VALUES ('Congresso Linux', '2021-
 INSERT INTO tb_event(name, date, url, city_id) VALUES ('Semana Spring React', '2021-05-03', 'https://devsuperior.com.br', 3);
 
 
-INSERT INTO tb_user ( email, password) VALUES ( 'alex@gmail.com', '123456');
-INSERT INTO tb_user ( email, password) VALUES ('maria@gmail.com', '123456');
+-- Senha dos usuarios de exemplo: 123456 (BCrypt)
+INSERT INTO tb_user ( email, password) VALUES ( 'alex@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
+INSERT INTO tb_user ( email, password) VALUES ('maria@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
 
 INSERT INTO tb_role (authority) VALUES ('ROLE_OPERATOR');
 INSERT INTO tb_role (authority) VALUES ('ROLE_ADMIN');
 
 INSERT INTO tb_user_role (user_id, role_id) VALUES (1, 1);
+
 INSERT INTO tb_user_role (user_id, role_id) VALUES (2, 1);
 INSERT INTO tb_user_role (user_id, role_id) VALUES (2, 2);

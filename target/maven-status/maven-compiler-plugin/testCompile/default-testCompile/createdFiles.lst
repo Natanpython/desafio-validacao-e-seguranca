@@ -1,0 +1,4 @@
+com\devsuperior\bds04\tests\TokenUtil.class
+com\devsuperior\bds04\controllers\CityControllerIT.class
+com\devsuperior\bds04\config\SecurityIntegrationTest.class
+com\devsuperior\bds04\controllers\EventControllerIT.class
