@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.devsuperior.bds04.config.SecurityIntegrationTest
--------------------------------------------------------------------------------
-Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.37 s -- in com.devsuperior.bds04.config.SecurityIntegrationTest
