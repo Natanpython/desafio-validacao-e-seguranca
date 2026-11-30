@@ -26,7 +26,7 @@ public class EventController {
         return ResponseEntity.ok(dto);
     }
 
-    @PreAuthorize("hasRole('ROLE_ADMIN')")
+    @PreAuthorize("hasAnyRole('ROLE_ADMIN', 'ROLE_OPERATOR')")
     @PostMapping
     public ResponseEntity<EventDTO> insert(@Valid @RequestBody EventDTO dto){
         dto = eventService.inset(dto);

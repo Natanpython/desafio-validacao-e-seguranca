@@ -17,8 +17,8 @@ INSERT INTO tb_event(name, date, url, city_id) VALUES ('Semana Spring React', '2
 
 
 -- Senha dos usuarios de exemplo: 123456 (BCrypt)
-INSERT INTO tb_user ( email, password) VALUES ( 'alex@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
-INSERT INTO tb_user ( email, password) VALUES ('maria@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
+INSERT INTO tb_user ( email, password) VALUES ( 'ana@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
+INSERT INTO tb_user ( email, password) VALUES ('bob@gmail.com', '$2a$10$zlr6bXCfR7DL6B31n3PmVO54HYcqFENbSvGmwHtOD0udUP1nJfsY.');
 
 INSERT INTO tb_role (authority) VALUES ('ROLE_OPERATOR');
 INSERT INTO tb_role (authority) VALUES ('ROLE_ADMIN');
